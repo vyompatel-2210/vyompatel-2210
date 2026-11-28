@@ -41,10 +41,12 @@ I'm a Computer Science student at the University of Illinois Chicago. My goal is
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">Outfit Customizer</a></h3>
-      <p>A team-built desktop wardrobe app for organizing clothing and previewing outfits. The project won first place at a university hackathon.</p>
-      <p><strong>Tech:</strong> Python · CustomTkinter</p>
-      <p><a href="https://drive.google.com/file/d/1EXmlPoMBV3whtTnDj0fc3KJ9gpmdS0-q/view?usp=sharing">Watch the demo</a> · <a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">Screenshots and details</a></p>
-      <p><em>Archived showcase; application source code is not included in this repository.</em></p>
+      <p>A desktop wardrobe app with custom clothing illustrations, saved outfits, and occasion-based outfit planning. Built on my team’s first-place university hackathon project.</p>
+      <p><strong>Tech:</strong> Python · CustomTkinter · SQLite · Pillow</p>
+      <p><a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210#start-on-windows">Code and run instructions</a> · <a href="https://drive.google.com/file/d/1EXmlPoMBV3whtTnDj0fc3KJ9gpmdS0-q/view?usp=sharing">Original hackathon demo</a></p>
+      <a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">
+        <img src="https://raw.githubusercontent.com/vyompatel-2210/vyompatel-2210/main/assets/outfit-customizer-preview.png" alt="Everyday, dinner, and campus outfit illustrations rendered by the current Outfit Customizer app" width="100%">
+      </a>
     </td>
   </tr>
 </table>
