@@ -1,14 +1,30 @@
-# Hi, I'm Vyom Patel 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vyompatel-2210/vyompatel-2210/main/profile-banner.png" alt="Cosmic banner labeled DATA to AI/ML, with data points forming a growing neural network" width="100%">
+</p>
 
-I'm a Computer Science student at the University of Illinois Chicago building Python applications and data projects.
+<h1 align="center">Hi, I'm Vyom Patel 👋</h1>
 
-[LinkedIn](https://www.linkedin.com/in/vyom-a-patel/)
+<p align="center"><strong>Computer Science student at UIC · Chicago, Illinois</strong></p>
+<p align="center">Growing toward AI/ML development, with data as my foundation.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vyom-a-patel/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Python-Building-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Data-Exploring-168AAD?style=for-the-badge" alt="Data">
+  <img src="https://img.shields.io/badge/AI%2FML-Growing-7657D6?style=for-the-badge" alt="Growing in AI and machine learning">
+</p>
 
 ## About me
 
-- I enjoy turning ideas into useful software with clear, modular design.
-- I'm currently building projects with Python, SQL, and data tools.
-- I care about making projects easy to understand, run, and explore.
+I'm a Computer Science student at the University of Illinois Chicago. My goal is to grow into AI/ML development by building on Python and data work: understanding the data, finding useful patterns, and learning how those patterns can support machine learning.
+
+- I build Python applications and data projects.
+- I enjoy modular software design and clear, useful outputs.
+- I'm developing my skills toward AI/ML and data-focused work.
+
+## Achievement
+
+🏆 **First place at a university hackathon** with the team that built the Outfit Customizer.
 
 ## Featured projects
 
@@ -16,9 +32,9 @@ I'm a Computer Science student at the University of Illinois Chicago building Py
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vyompatel-2210/divvy-pipeline">Chicago Divvy Trips Pipeline</a></h3>
-      <p>A Python and DuckDB pipeline that cleans Chicago bike-share trip data and analyzes demand by hour, day type, and station.</p>
-      <p><strong>Tech:</strong> Python, DuckDB, SQL</p>
-      <p><a href="https://github.com/vyompatel-2210/divvy-pipeline#setup">Setup and run instructions</a></p>
+      <p>A Python, DuckDB, and SQL project that cleans public bike-share trip data and analyzes trends by hour, day type, and station.</p>
+      <p><strong>Tech:</strong> Python · DuckDB · SQL</p>
+      <p><a href="https://github.com/vyompatel-2210/divvy-pipeline#setup">Read the project and run it</a></p>
       <a href="https://github.com/vyompatel-2210/divvy-pipeline/blob/main/docs/avg_departures_by_hour.png">
         <img src="https://raw.githubusercontent.com/vyompatel-2210/divvy-pipeline/main/docs/avg_departures_by_hour.png" alt="Divvy trip departures by hour" width="100%">
       </a>
@@ -26,14 +42,14 @@ I'm a Computer Science student at the University of Illinois Chicago building Py
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">Outfit Customizer</a></h3>
       <p>A team-built desktop wardrobe app for organizing clothing and previewing outfits. The project won first place at a university hackathon.</p>
-      <p><strong>Tech:</strong> Python, CustomTkinter</p>
-      <p><a href="https://drive.google.com/file/d/1EXmlPoMBV3whtTnDj0fc3KJ9gpmdS0-q/view?usp=sharing">Watch the project demo</a> · <a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">Screenshots and project details</a></p>
-      <p><em>Archived showcase; source code is not included in this repository.</em></p>
+      <p><strong>Tech:</strong> Python · CustomTkinter</p>
+      <p><a href="https://drive.google.com/file/d/1EXmlPoMBV3whtTnDj0fc3KJ9gpmdS0-q/view?usp=sharing">Watch the demo</a> · <a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">Screenshots and details</a></p>
+      <p><em>Archived showcase; application source code is not included in this repository.</em></p>
     </td>
   </tr>
 </table>
 
-## Find me
+## Connect
 
-- [GitHub](https://github.com/vyompatel-2210)
 - [LinkedIn](https://www.linkedin.com/in/vyom-a-patel/)
+- [GitHub](https://github.com/vyompatel-2210)
