@@ -45,7 +45,7 @@ I'm a Computer Science student at the University of Illinois Chicago. My goal is
       <p><strong>Tech:</strong> Python · CustomTkinter · SQLite · Pillow</p>
       <p><a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210#start-on-windows">Code and run instructions</a> · <a href="https://drive.google.com/file/d/1EXmlPoMBV3whtTnDj0fc3KJ9gpmdS0-q/view?usp=sharing">Original hackathon demo</a></p>
       <a href="https://github.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210">
-        <img src="https://raw.githubusercontent.com/vyompatel-2210/vyompatel-2210/main/assets/outfit-customizer-preview.png" alt="Everyday, dinner, and campus outfit illustrations rendered by the current Outfit Customizer app" width="100%">
+        <img src="https://raw.githubusercontent.com/vyompatel-2210/Outfit-Customizer-by-Vyom-2210/main/docs/screenshots/home.png" alt="Screenshot of the running Outfit Customizer desktop app" width="100%">
       </a>
     </td>
   </tr>
